@@ -25,7 +25,7 @@ Currently, DEA Hotspots uses the following data sources.
     </thead>
     <tbody>
         <tr>
-            <td><a href="https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/">NASA’s Aqua spacecraft</a></td>
+            <td><a href="https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/">NASA's Aqua satellite</a></td>
             <td>
                 <ul>
                     <li><a href="https://science.nasa.gov/mission/aqua/modis/">Moderate Resolution Imaging Spectroradiometer (MODIS)</a></li>
@@ -33,23 +33,23 @@ Currently, DEA Hotspots uses the following data sources.
             </td>
         </tr>
         <tr>
-            <td><a href="https://ncc.nesdis.noaa.gov/NOAA-20/index.php">NOAA-20</a></td>
+            <td><a href="https://ncc.nesdis.noaa.gov/NOAA-20/index.php">NASA's NOAA-20 satellite</a></td>
             <td>
                 <ul>
-                    <li>Visible Infrared Imaging Radiometer Suite (VIIRS)</li>
+                    <li><a href="https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/">Visible Infrared Imaging Radiometer Suite (VIIRS)</a></li>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td><a href="https://ncc.nesdis.noaa.gov/NOAA-21/index.php">NOAA-21</a></td>
+            <td><a href="https://ncc.nesdis.noaa.gov/NOAA-21/index.php">NASA's NOAA-21 satellite</a></td>
             <td>
                 <ul>
-                    <li>Visible Infrared Imaging Radiometer Suite (VIIRS)</li>
+                    <li><a href="https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/">Visible Infrared Imaging Radiometer Suite (VIIRS)</a></li>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td><a href="https://www.jma.go.jp/jma/jma-eng/satellite/himawari89.html">JMA’s Himawari-9 satellite</a></td>
+            <td><a href="https://www.jma.go.jp/jma/jma-eng/satellite/himawari89.html">JMA's Himawari-9 satellite</a></td>
             <td>
                 <ul>
                     <li><a href="https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/spsg_ahi.html">Advanced Himawari Imager (AHI)</a></li>
