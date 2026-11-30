@@ -36,7 +36,7 @@ Currently, DEA Hotspots uses the following data sources.
             <td><a href="https://ncc.nesdis.noaa.gov/NOAA-20/index.php">NASA's NOAA-20 satellite</a></td>
             <td>
                 <ul>
-                    <li><a href="https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/">Visible Infrared Imaging Radiometer Suite (VIIRS)</a></li>
+                    <li><a href="https://www.earthdata.nasa.gov/data/instruments/viirs">Visible Infrared Imaging Radiometer Suite (VIIRS)</a></li>
                 </ul>
             </td>
         </tr>
@@ -44,7 +44,7 @@ Currently, DEA Hotspots uses the following data sources.
             <td><a href="https://ncc.nesdis.noaa.gov/NOAA-21/index.php">NASA's NOAA-21 satellite</a></td>
             <td>
                 <ul>
-                    <li><a href="https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/">Visible Infrared Imaging Radiometer Suite (VIIRS)</a></li>
+                    <li><a href="https://www.earthdata.nasa.gov/data/instruments/viirs">Visible Infrared Imaging Radiometer Suite (VIIRS)</a></li>
                 </ul>
             </td>
         </tr>
