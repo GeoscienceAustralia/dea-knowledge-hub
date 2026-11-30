@@ -18,7 +18,7 @@ Currently, DEA Hotspots uses the following data sources.
 
 | Satellite | Sensor |
 |---|---|
-| [NASA's Aqua satellite](https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/) | [Moderate Resolution Imaging Spectroradiometer (MODIS)](https://science.nasa.gov/mission/aqua/modis/) |
-| [NASA's NOAA-20 satellite](https://ncc.nesdis.noaa.gov/NOAA-20/index.php) | [Visible Infrared Imaging Radiometer Suite (VIIRS)](https://www.earthdata.nasa.gov/data/instruments/viirs) |
-| [NASA's NOAA-21 satellite](https://ncc.nesdis.noaa.gov/NOAA-21/index.php) | [Visible Infrared Imaging Radiometer Suite (VIIRS)](https://www.earthdata.nasa.gov/data/instruments/viirs) |
-| [JMA's Himawari-9 satellite](https://www.jma.go.jp/jma/jma-eng/satellite/himawari89.html) | [Advanced Himawari Imager (AHI)](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/spsg_ahi.html) |
+| [Aqua](https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/) | [Moderate Resolution Imaging Spectroradiometer (MODIS)](https://science.nasa.gov/mission/aqua/modis/) |
+| [NOAA-20](https://ncc.nesdis.noaa.gov/NOAA-20/index.php) | [Visible Infrared Imaging Radiometer Suite (VIIRS)](https://www.earthdata.nasa.gov/data/instruments/viirs) |
+| [NOAA-21](https://ncc.nesdis.noaa.gov/NOAA-21/index.php) | [Visible Infrared Imaging Radiometer Suite (VIIRS)](https://www.earthdata.nasa.gov/data/instruments/viirs) |
+| [Himawari-9](https://www.jma.go.jp/jma/jma-eng/satellite/himawari89.html) | [Advanced Himawari Imager (AHI)](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/spsg_ahi.html) |
