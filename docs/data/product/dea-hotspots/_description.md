@@ -16,45 +16,9 @@ For more detailed technical information, view the [Hotspots Product Description 
 
 Currently, DEA Hotspots uses the following data sources.
 
-<table class="table">
-    <thead>
-        <tr>
-            <th>Satellite</th>
-            <th>Sensors used</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td><a href="https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/">NASA's Aqua satellite</a></td>
-            <td>
-                <ul>
-                    <li><a href="https://science.nasa.gov/mission/aqua/modis/">Moderate Resolution Imaging Spectroradiometer (MODIS)</a></li>
-                </ul>
-            </td>
-        </tr>
-        <tr>
-            <td><a href="https://ncc.nesdis.noaa.gov/NOAA-20/index.php">NASA's NOAA-20 satellite</a></td>
-            <td>
-                <ul>
-                    <li><a href="https://www.earthdata.nasa.gov/data/instruments/viirs">Visible Infrared Imaging Radiometer Suite (VIIRS)</a></li>
-                </ul>
-            </td>
-        </tr>
-        <tr>
-            <td><a href="https://ncc.nesdis.noaa.gov/NOAA-21/index.php">NASA's NOAA-21 satellite</a></td>
-            <td>
-                <ul>
-                    <li><a href="https://www.earthdata.nasa.gov/data/instruments/viirs">Visible Infrared Imaging Radiometer Suite (VIIRS)</a></li>
-                </ul>
-            </td>
-        </tr>
-        <tr>
-            <td><a href="https://www.jma.go.jp/jma/jma-eng/satellite/himawari89.html">JMA's Himawari-9 satellite</a></td>
-            <td>
-                <ul>
-                    <li><a href="https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/spsg_ahi.html">Advanced Himawari Imager (AHI)</a></li>
-                </ul>
-            </td>
-        </tr>
-    </tbody>
-</table>
+| Satellite | Sensor |
+|---|---|
+| [NASA's Aqua satellite](https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/) | [Moderate Resolution Imaging Spectroradiometer (MODIS)](https://science.nasa.gov/mission/aqua/modis/) |
+| [NASA's NOAA-20 satellite](https://ncc.nesdis.noaa.gov/NOAA-20/index.php) | [Visible Infrared Imaging Radiometer Suite (VIIRS)](https://www.earthdata.nasa.gov/data/instruments/viirs) |
+| [NASA's NOAA-21 satellite](https://ncc.nesdis.noaa.gov/NOAA-21/index.php) | [Visible Infrared Imaging Radiometer Suite (VIIRS)](https://www.earthdata.nasa.gov/data/instruments/viirs) |
+| [JMA's Himawari-9 satellite](https://www.jma.go.jp/jma/jma-eng/satellite/himawari89.html) | [Advanced Himawari Imager (AHI)](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/spsg_ahi.html) |
