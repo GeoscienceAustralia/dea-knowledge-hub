@@ -12,13 +12,6 @@ The full collection of data is contained in the [National Spectral Database](htt
 Satellite data can be found on [DEA maps](https://maps.dea.ga.gov.au/). An explanation of how to read these reports can be found on the
 [Daily Validation Summary Reports](https://knowledge.dea.ga.gov.au/guides/setup/validation/daily-summary-reports/) page.
 
-"SWIR2","0.02","0.018","0.012","0.013"
-IMPORTANT NOTE: Both Landsat and Sentinel products are affected by poor correction of the Aerosol Optical Thickness (AOT) for this location and date.
-This appears to be a limitation on the input AOT data, rather than the model used to generate the products. This manifests as significantly darker
-short wavelength bands (CA, blue, green, red) and slightly brighter in other bands. Results for this site and day will not be included in future work.
-Also note that the overpass occurred approximately 3 days before the field site measurements, which is outside of normal procedure to measure the
-site within 24 hours of an overpass.
-
 :::{contents} In this report
 :local:
 :backlinks: none
@@ -99,45 +92,6 @@ The line of best fit is not shown, but its parameters are given in the bottom-ri
 :::
 ::::
 :::::
-
-## Fractional Cover
-
-A more detailed description of these results can be found at
-[Daily Validation Summary Reports](https://knowledge.dea.ga.gov.au/guides/setup/validation/daily-summary-reports/).
-
-[DEA Fractional Cover (FC)](https://www.ga.gov.au/scientific-topics/dea/dea-data-and-products/dea-fractional-cover)
-is a derivative product, based on measured surface reflectance. Here, we apply
-the same processing to the field measurements to compare the satellite- and
-field-derived FC values. Please note, this is not validation of DEA Fractional Cover,
-but rather quantifying the differences between field and satellite measurements an
-their impact on derivative products. There is currently no FC product based on Sentinel
-measurements, so we only validate Landsat-derived FC.
-The following figures provide a comparison of FC
-derived from Landsat and field data, where available. (Click a figure to view it at full size.)
-
-:::::{grid} 1 1 2 2
-::::{grid-item}
-:::{figure} ./FCStats-2026-06-11-VICWAR2.png
-Rows show results for Bare Soil (BS), Non-Photosynthetic Vegetation (NPV), Photosynthetic
-Vegetation (PV) and Unmixing Error (UE), respectively. The left column shows the range of FC
-values, on a pixel-by-pixel basis, using the satellite data. The middle panels show the 
-difference between satellite- and field-derived FC values. The right panels show a histogram
-of differences, together with summary statistics for the field site.
-
-:::
-::::
-::::{grid-item}
-:::{figure} ./FC-2026-06-11-VICWAR2.png
-
-The four panels show FC values for today (blue) and previous (black) field site measurements.
-The solid line represents that one-to-one equality between field and satellite measurements.
-Error bars are shown with today's data, which represent the variation in the pixel values over
-the field site.
-
-:::
-::::
-:::::
-    
 
 
 % :::{tags} validation, site_validation, landsat_8_validation, sentinel_2_validation
