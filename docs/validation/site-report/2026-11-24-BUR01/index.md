@@ -23,7 +23,7 @@ These variables and environmental factors were present on the day the data were 
 "Time of Landsat 8 overpass (UTC)", 2026-11-23 23:56:38
 "Time of Sentinel-2C overpass (UTC)", 2026-11-24 00:06:31
 "GPS quality","Good"
-"Reference position","0E, 0S (WGS84)"
+"Reference position","148.657837E, 35.053023S (WGS84)"
 "Matchup quality for Landsat 8","Excellent"
 "Matchup quality for Sentinel-2C","Mediocre"
 :::
