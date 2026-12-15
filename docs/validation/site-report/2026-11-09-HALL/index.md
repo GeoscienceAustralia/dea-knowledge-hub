@@ -18,7 +18,7 @@ These variables and environmental factors were present on the day the data were 
 :::{csv-table}
 :class: validation-report-variables-table
 
-"Instrument(s) used","ASD FR4 (18179/3)"
+"Instrument(s) used","SR-3500_20680T1"
 "Time of field site measurements (UTC)","2026-11-08 23:09:39 to 2026-11-09 01:04:48"
 "Time of Sentinel-2B overpass (UTC)", 2026-11-09 00:06:32
 "Time of Landsat 9 overpass (UTC)", 2026-11-08 23:50:50

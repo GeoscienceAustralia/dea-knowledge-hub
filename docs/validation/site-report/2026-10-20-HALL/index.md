@@ -18,7 +18,7 @@ These variables and environmental factors were present on the day the data were 
 :::{csv-table}
 :class: validation-report-variables-table
 
-"Instrument(s) used","ASD FR4 (18179/3)"
+"Instrument(s) used","SR-3500_20680T1"
 "Time of field site measurements (UTC)","2026-10-20 00:15:26 to 2026-10-20 04:49:43"
 "Time of overpass (UTC)", 2026-10-20 00:06:31
 "GPS quality","Good"
