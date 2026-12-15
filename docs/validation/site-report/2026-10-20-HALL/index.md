@@ -22,7 +22,7 @@ These variables and environmental factors were present on the day the data were 
 "Time of field site measurements (UTC)","2026-10-20 00:15:26 to 2026-10-20 04:49:43"
 "Time of overpass (UTC)", 2026-10-20 00:06:31
 "GPS quality","Good"
-"Reference position","0.0E, 0.0S (WGS84)"
+"Reference position","149.065348E, 35.182784S (WGS84)"
 "Matchup quality","Good"
 :::
 
