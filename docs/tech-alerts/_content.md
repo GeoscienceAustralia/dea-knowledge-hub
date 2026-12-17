@@ -1,6 +1,46 @@
 % See the DEA Tech Alerts documentation:
 % https://docs.dev.dea.ga.gov.au/public_services/dea_knowledge_hub/tech_alerts_changelog.html
 
+(dec-2026-holiday-support-arrangements)=
+
+## 17 December 2026: Planned service interruptions and support arrangements over the holiday period 
+
+Some Digital Earth Australia (DEA) services will be temporarily unavailable over the holiday period as a precautionary security measure. These planned interruptions will help reduce security risks during a period of limited technical support and system monitoring. 
+
+### Affected services
+
+The following services will be temporarily unavailable: 
+
+| Service  | Unavailable  |
+|---|---|
+| [Australian National Spectral Database](/data/product/australian-national-spectral-database/)  | 17 Dec 2026 – 18 January 2027 |
+| [Daily SatPaths](/data/product/daily-satpaths-beta/)  | 17 Dec 2026 – 18 January 2027 |
+| [DEA Explorer (including STAC API)](/guides/setup/explorer_guide/) | 23 Dec 2026 – 5 January 2027  |
+| [DEA Sandbox](/guides/setup/Sandbox/sandbox/) | 23 Dec 2026 – 5 January 2027 |
+
+All dates are inclusive. 
+
+Users will be unable to access these services during the specified periods. Services are expected to be restored following their respective shutdown periods, subject to technical checks. 
+
+Most DEA products, data and online services will remain available throughout the holiday period, although some data updates may be delayed. 
+
+For reliable access to the latest available satellite imagery, use: 
+
+* [Sentinel-2 Near-Real-Time](https://communication.ga.gov.au/link/id/zzzz6b232e76eef3a555Pzzzz61dd09825c25b304/page.html)
+* [Landsat-9 Near-Real-Time](https://communication.ga.gov.au/link/id/zzzz6b232e76f0c35721Pzzzz61dd09825c25b304/page.html) 
+
+### Support arrangements
+
+DEA will have limited support available from **Wednesday 16 December 2026 to Sunday 17 January 2027**. 
+
+| Period  | Support availability  |
+|---|---|
+| 16–24 December 2026   | Limited technical support |
+| 25 December 2026 – 4 January 2027  | No technical support  |
+| 5–17 January 2027  | Limited technical support  |
+
+Responses to enquiries may take longer than usual during this period. 
+
 (oct-2026-sandbox-environment-upgrade)=
 
 ## 20 Oct 2026: Sandbox environment upgrade
