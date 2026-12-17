@@ -7,6 +7,12 @@
 
 Some Digital Earth Australia (DEA) services will be temporarily unavailable over the holiday period as a precautionary security measure. These planned interruptions will help reduce security risks during a period of limited technical support and system monitoring. 
 
+### Latest updates
+
+| Date  | Update  |
+|---|---|
+| 24 December 2026   | DEA Sandbox and DEA Explorer are now offline. These services will be back online on the 5 January 2027. |
+
 ### Affected services
 
 The following services will be temporarily unavailable: 
