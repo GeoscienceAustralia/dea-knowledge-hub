@@ -7,7 +7,7 @@
 
 Some Digital Earth Australia (DEA) services will be temporarily unavailable over the holiday period as a precautionary security measure. These planned interruptions will help reduce security risks during a period of limited technical support and system monitoring. 
 
-### Affected service
+### Affected services
 
 The following services will be temporarily unavailable: 
 
