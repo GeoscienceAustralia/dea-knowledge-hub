@@ -100,7 +100,7 @@ A more detailed description of these results can be found at
 is a derivative product, based on measured surface reflectance. Here, we apply
 the same processing to the field measurements to compare the satellite- and
 field-derived FC values. Please note, this is not validation of DEA Fractional Cover,
-but rather quantifying the differences between field and satellite measurements an
+but rather quantifying the differences between field and satellite measurements and
 their impact on derivative products. There is currently no FC product based on Sentinel
 measurements, so we only validate Landsat-derived FC.
 No Landsat overpasses were matched to this dataset.
