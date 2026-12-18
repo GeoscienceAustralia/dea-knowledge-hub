@@ -11,7 +11,9 @@ Some Digital Earth Australia (DEA) services will be temporarily unavailable over
 
 | Date  | Update  |
 |---|---|
-| 24 December 2026   | DEA Sandbox and DEA Explorer are now offline. These services will be back online on the 5 January 2027. |
+| 17 December 2026  | Australian National Spectral Database and Daily SatPaths are now offline. These services will be back online on the 18 January 2027. |
+| 18 December 2026  | DEA Sandbox is now offline. It will be back online on the 7 January 2027.  |
+| 24 December 2026  | DEA Explorer is now offline. It will be back online on the 5 January 2027. |
 
 ### Affected services
 
@@ -22,7 +24,7 @@ The following services will be temporarily unavailable:
 | [Australian National Spectral Database](/data/product/australian-national-spectral-database/)  | 17 Dec 2026 – 18 January 2027 |
 | [Daily SatPaths](/data/product/daily-satpaths-beta/)  | 17 Dec 2026 – 18 January 2027 |
 | [DEA Explorer (including STAC API)](/guides/setup/explorer_guide/) | 23 Dec 2026 – 5 January 2027  |
-| [DEA Sandbox](/guides/setup/Sandbox/sandbox/) | 23 Dec 2026 – 5 January 2027 |
+| [DEA Sandbox](/guides/setup/Sandbox/sandbox/) | 18 Dec 2026 – 7 January 2027 |
 
 All dates are inclusive. 
 
