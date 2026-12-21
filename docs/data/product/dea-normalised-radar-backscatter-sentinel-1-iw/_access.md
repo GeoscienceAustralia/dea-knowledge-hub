@@ -11,9 +11,10 @@ This product is available through the DEA public data store. Use the collection 
 
 ## Using the data 
 
-Backscatter is supplied in linear power. To convert valid positive values to decibels, use `10 × log10(backscatter)`. Apply the layover/shadow mask before analysis. Static layers can be used to convert `gamma0` to `beta0` or `sigma0`. 
+Backscatter is supplied in linear power. To convert valid positive values to decibels, use $10 \times \log_{10}(\texttt{backscatter})$. Apply the layover/shadow mask before analysis. Static layers can be used to convert `gamma0` to `beta0` ($\gamma^0 \rightarrow \beta^0$) or `sigma0`($\gamma^0 \rightarrow \sigma^0$). 
 
 All acquisitions of the same burst are placed on the same grid. This allows a time series to be created without additional image-to-image alignment. Regional analyses may require multiple bursts to be selected and mosaicked. 
 
 *Under construction*
+
 We have notebooks [here](https://github.com/eloise-b/de-sar-sample-data).
