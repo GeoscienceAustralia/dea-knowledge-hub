@@ -3,7 +3,7 @@
 # Specifications
 
 short_name: GA Sentinel-1 IW Normalised Radar Backscatter
-full_technical_name: Geoscience Australia Sentinel-1 Interferometric Wide Normalised Radar Backscatter Collection 1 
+full_technical_name: Geoscience Australia Sentinel-1 Interferometric Wide Normalised Radar Backscatter Collection 1
 # header_image: /_files/example/image.png
 
 version_number: 1.0.0
@@ -31,13 +31,14 @@ product_ids:
   - ga_s1_nrb_iw_vv_vh_1
   - ga_s1_nrb_iw_hh_1
   - ga_s1_nrb_iw_hh_hv_1
+  - ga_s1_nrb_iw_static_1
 
 parent_products:
   - name: null
     link: null
 
 collections:
-  - name: Geoscience Australia Sentinel-1 Collection 1   
+  - name: Geoscience Australia Sentinel-1 Interferometric Wide Normalised Radar Backscatter Collection 1 
     link: null
 
 # doi: 10.00000/000000
@@ -55,17 +56,33 @@ citations_custom: null
 
 tags:
   - geoscience_australia_sentinel_1_collection_1
+  - synthetic_aperture_radar
+  - SAR
+  - normalised_radar_backscatter
   - analysis_ready_data
   - satellite_images
   - earth_observation  
 
 # Access
 
+# TODO is links here when we have them!
 # access_links_maps:
 #   - link: https://example.com
 #     name: See it on a map
 
-# access_links_explorers:
+access_links_explorers:
+  - link: https://data.dea.ga.gov.au/?prefix=baseline/ga_s1_nrb_iw_vv_1/
+    name: Data explorer: ga_s1_nrb_iw_vv_1/ 
+  - link: https://data.dea.ga.gov.au/?prefix=baseline/ga_s1_nrb_iw_vv_vh_1/
+    name: Data explorer: ga_s1_nrb_iw_vv_vh_1
+  - link: https://data.dea.ga.gov.au/?prefix=baseline/ga_s1_nrb_iw_hh_1/
+    name: Data explorer: ga_s1_nrb_iw_hh_1  
+  - link: https://data.dea.ga.gov.au/?prefix=baseline/ga_s1_nrb_iw_hh_hv_1/
+    name: Data explorer: ga_s1_nrb_iw_hh_hv_1
+  - link: https://data.dea.ga.gov.au/?prefix=baseline/ga_s1_nrb_iw_static_1/
+    name: Data explorer: ga_s1_nrb_iw_static_1
+  
+
 #   - link: https://example.com
 #     name: Data explorer
 
