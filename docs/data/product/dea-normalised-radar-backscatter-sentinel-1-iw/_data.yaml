@@ -115,10 +115,10 @@ access_links_explorers:
 
 # History
 
-# previous_versions:
-#   - version_number: 1.0.0
-#     title: Example product
-#     slug: example-product-1.0.0
+previous_versions:
+  - version_number: 1.0.0
+    title: Current Version
+    slug: GA-Sentinel-1-IW-Normalised-Radar-Backscatter-1.0.0
 
 # SEO
 
@@ -131,6 +131,6 @@ enable_description: true
 enable_quality: true
 enable_specifications: true
 enable_access: true
-enable_history: false
+enable_history: true
 enable_faqs: false
 enable_credits: true
