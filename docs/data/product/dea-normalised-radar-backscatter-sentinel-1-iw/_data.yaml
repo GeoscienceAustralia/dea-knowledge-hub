@@ -70,6 +70,7 @@ tags:
 #   - link: https://example.com
 #     name: See it on a map
 
+# TODO check which one needs to be visible, the one in access or the one here
 access_links_explorers:
   - link: https://data.dea.ga.gov.au/?prefix=baseline/ga_s1_nrb_iw_vv_1/
     name: Data explorer: ga_s1_nrb_iw_vv_1/ 
