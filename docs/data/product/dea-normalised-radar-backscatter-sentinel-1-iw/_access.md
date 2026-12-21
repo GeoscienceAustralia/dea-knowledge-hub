@@ -1,7 +1,7 @@
 
 ## Accessing this data
 
-This product is available through the DEA public data store. Use the collection that matches the polarisation required for your analysis. 
+This product is available through the [DEA Public Data Repository](https://data.dea.ga.gov.au/?prefix=baseline/). Use the collection that matches the polarisation required for your analysis. 
 
 * [ga_s1_nrb_iw_vv_1/](https://data.dea.ga.gov.au/?prefix=baseline/ga_s1_nrb_iw_vv_1/) 
 * [ga_s1_nrb_iw_vv_vh_1/](https://data.dea.ga.gov.au/?prefix=baseline/ga_s1_nrb_iw_vv_vh_1/) 
