@@ -48,6 +48,11 @@ DEA will have limited support available from **Wednesday 16 December 2026 to Sun
 
 Responses to enquiries may take longer than usual during this period. 
 
+## 11 Dec 2026: Alchemist software stack upgrade
+
+:::{include} ../_components/tech-alert-dec-2026-alchemist-upgrade.md
+:::
+
 (oct-2026-sandbox-environment-upgrade)=
 
 ## 20 Oct 2026: Sandbox environment upgrade
