@@ -22,6 +22,6 @@ Backscatter (`gamma0`, or $\gamma^0$) is supplied in linear power. To convert va
 
 All acquisitions of the same burst are placed on the same grid. This allows a time series to be created without additional image-to-image alignment. Regional analyses may require multiple bursts to be selected and mosaicked. 
 
-*Under construction*
+**Under construction**
 
 We have notebooks [here](https://github.com/eloise-b/de-sar-sample-data).

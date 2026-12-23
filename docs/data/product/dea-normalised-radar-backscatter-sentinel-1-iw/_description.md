@@ -1,27 +1,21 @@
 
-## Background 
+## Product Description
 
-The European Space Agency (ESA) has operated the Sentinel-1C-band Synthetic Aperture Radar satellite series since 2014. Unlike optical satellites, Sentinel-1 transmits microwave energy and measures the signal returned from the Earth’s surface. This allows observations to be captured by day or night and through cloud, smoke and haze. 
+The European Space Agency (ESA) has operated the Sentinel-1 C-band Synthetic Aperture Radar satellite series since 2014. Unlike optical satellites, Sentinel-1 transmits microwave energy and measures the signal returned from the Earth’s surface. This allows observations to be captured by day or night and through cloud, smoke and haze. 
 
-However, raw radar measurements do not directly characterise the surface. The signal is affected by viewing geometry, topography, sensor calibration, thermal noise, and the area of ground represented by each radar sample. To make accurate comparisons of imagery acquired at different times and geographic locations, it is necessary to correct these effects so the data are consistent and can be compared over time. 
+However, raw radar measurements cannot be used to consistently characterise the surface. The signal is affected by viewing geometry, topography, sensor calibration, thermal noise, and the area of ground represented by each radar sample. To make accurate comparisons of imagery acquired at different times and geographic locations, it is necessary to correct these effects so the data are consistent across time. 
 
 This product takes Sentinel-1 imagery captured over the Australian continent and the Antarctic coastal zone and corrects for radiometric and geometric effects. The result is calibrated and standardised radar backscatter data, which is useful for identifying and quantifying environmental change, particularly where cloud, smoke or darkness limits optical imagery. 
 
-## What this product offers 
+The imagery is captured using the C-band Synthetic Aperture Radar (SAR) instrument aboard the Sentinel-1 satellites in Interferometric Wide (IW) swath mode. 
 
-The imagery is captured using the C-band Synthetic Aperture Radar instrument aboard the Sentinel-1 satellites in Interferometric Wide swath mode. 
+**Placeholder for figure**
 
-This product is a single, cohesive Analysis Ready Data (ARD) package, which allows the analysis of radar backscatter data with minimal additional correction. It provides calibrated, noise-corrected backscatter at 20 m pixel spacing, with radiometric and geometric terrain corrections applied using a region-specific digital elevation model (DEM). Values are provided on a linear scale using the gamma-nought (γ<sub>0</sub>, `gamma0`) convention, which reduces variation caused by differing observation geometries and is recommended for most land applications. Ancillary layers are also provided so users can easily convert to other conventions, such as sigma-nought (σ<sub>0</sub>, `sigma0`), which is commonly used in sea ice and ice sheet studies in the Antarctic region. The product has been assessed as meeting the Committee on Earth Observation Satellites (CEOS) ARD requirements for NRB. 
+This product is a single, cohesive Analysis Ready Data (ARD) package, which allows the analysis of radar backscatter data with minimal additional correction. It provides calibrated, noise-corrected backscatter at 20 m pixel spacing, with radiometric and geometric terrain corrections applied using a region-specific digital elevation model (DEM). Values are provided on a linear scale using the gamma-nought ($\gamma^{0}$ , `gamma0`) convention, which reduces variation caused by differing observation geometries and is recommended for most land applications. Ancillary layers are also provided so users can easily convert to other conventions, such as sigma-nought ($\sigma^{0}$, `sigma0`), which is commonly used in sea ice and ice sheet studies in the Antarctic region. 
 
-Sentinel 1 can collect data in single-polarisation and dual-polarisation modes: 
-* In single-polarisation mode, the transmitted and received signal is either VV or HH. 
-* In dual-polarisation mode, the system transmits in one polarisation (VV or HH) and records both the co-polarised and cross-polarised returns: VV+VH or HH+HV. 
+The product has been peer reviewed by the [Committee on Earth Observation Satellites (CEOS) ARD working group as satisfying the CEOS ARD Normalised Radar Backscatter (NRB) consolidated SAR Product Family Specification (version 1.2)](https://ceos.org/ard/) (hereafter CEOS ARD Requirements for SAR NRB (v1.2)).  
 
-Based on these acquisition modes, four NRB product variants are generated from Sentinel 1 data. The trailing number in each product name is the collection number: 
-* ga_s1_nrb_iw_vv_1 
-* ga_s1_nrb_iw_vv_vh_1 
-* ga_s1_nrb_iw_hh_1 
-* ga_s1_nrb_iw_hh_hv_1 
+
 
 ## Applications 
 
@@ -40,40 +34,94 @@ This product can be used for:
 
 ## Technical information
 
+### Product variants and Polarisatopm
+Sentinel 1 can collect data in single-polarisation and dual-polarisation modes: 
+* In single-polarisation mode, the transmitted and received signal is either VV (transmit vertical, receive vertical) or HH (transmit horizontal, receive horizontal). 
+* In dual-polarisation mode, the system transmits in one polarisation (VV or HH) and records both the co-polarised and cross-polarised returns: VV+VH or HH+HV (where VH means ‘transmit vertical, receive horizontal’ and HV means ‘transmit horizontal, receive vertical’). 
+
+Based on these acquisition modes, four NRB product variants are generated from Sentinel 1 data. 
+Table 1: Product Variants
+|Product ID |Bands |Description|
+|:------------------:|:--------:|:------------------------------------------------------------------:|
+|`ga_s1_nrb_iw_vv_1` |VV |Gamma-nought ($\gamma^{0}$, `gamma0`) VV backscatter and mask|
+|`ga_s1_nrb_iw_vv_vh_1` |VV, VH |Gamma-nought ($\gamma^{0}$, `gamma0`) VV and VH backscatter and mask|
+|`ga_s1_nrb_iw_hh_1` |HH |Gamma-nought ($\gamma^{0}$, `gamma0`) HH backscatter and mask|
+|`ga_s1_nrb_iw_hh_hv_1` |HH, HV |Gamma-nought ($\gamma^{0}$, `gamma0`) HH and HV backscatter and mask|
+
+The trailing number in each product name is the collection number
+
 ### Synthetic Aperture Radar 
 
 Sentinel-1 is a side-looking C-band radar system. Backscatter is influenced by surface roughness, structure, moisture and the orientation of the surface relative to the sensor. Co-polarised channels such as VV and HH and cross-polarised channels such as VH and HV provide complementary information about surface and volume scattering. 
 
+
 ### The Analysis Ready Data concept 
 
-The Analysis Ready Data (ARD) package allows you to get up and running with your analysis as quickly as possible with minimal data preparation and additional input. This makes it simpler for you to develop applications and for the database to execute queries. 
-
-The satellite data has been processed to a minimum set of requirements and organised into a form that allows immediate analysis and interoperability through time and with other datasets. This dataset has been peer-reviewed and satisfies the SAR NRB [CEOS Analysis Ready Data Requirements](https://ceos.org/ard/) according to the SAR Product Family Specifications version 1.2. 
+These satellite data have been processed to a minimum set of requirements and organised into a form that allows for analysis and interoperability across time and with other datasets. This dataset has been peer-reviewed and satisfies the CEOS ARD Requirements for SAR NRB (v1.2). 
 
 ### Conversions between backscatter conventions 
 
-Normalised Radar Backscatter (NRB) is `gamma0` backscatter, a convention that minimises the effects of terrain by using a reference area that is perpendicular to the line of sight. Other backscatter conventions can be used, depending on the application, and can be reached using the following calculations.  
+Normalised Radar Backscatter (NRB) is gamma-nought ($\gamma^{0}$, `gamma0`) backscatter, a convention that minimises the effects of terrain by using a reference area that is perpendicular to the line of sight. Other backscatter conventions can be used, depending on the application, and can be reached using the following calculations. These are:
 
-* `beta_0 = gamma0 * gamma0_to_beta0` (this convention is what is directly observed by the radar sensor and uses no terrain model for radiometry) 
-* `sigma_0_T = gamma0 * gamma0_to_sigma0` (this convention removes some terrain effects and is commonly used for calibration purposes and has been extensively used older work) 
+* $\beta^{0}$ (beta-nought), known as radar backscatter
+* $\sigma^{0}_{T}$, or sigma-nought referenced to the terrain model / DEM 
+* $\sigma^{0}_{E}$ , or sigma-nought referenced to the ellipsoid (recommended for Antarctica) 
 
-`Sigma_0` and `gamma0` can also be calculated with reference to the ellipsoid. These conventions still have terrain effects but have been corrected for sensor geometry and the ellipsoid. 
+The follwoing convention is what is directly observed by the radar sensor and uses no terrain model for radiometry:
 
-* `sigma_0_E = gamma0 * gamma0_to_beta0 * sin(incidence_angle)` 
-* `gamma_0_E = gamma0 * gamma0_to_beta0 * tan(incidence_angle)` 
+<dl><dd>
 
-Note, the use of static layers gives an approximation and can yield slightly different values of `beta_0` and `sigma_0` compared to when calculated directly. These differences are very small and may only become larger over dramatic terrain.  
+$\beta^{0} = \gamma^{0} \times \texttt{gamma0_to_beta0_ratio}$
+
+Or
+
+`beta0 = gamma0 * gamma0_to_beta0_ratio`  
+
+</dd></dl>
+
+Where `gamma0` and `gamma0_to_beta0_ratio` are layers in the product.
+
+The following convention removes some terrain effects and is commonly used for calibration purposes and has been extensively used older work:
+
+<dl><dd>
+
+$\sigma^{0}_{T} = \gamma^{0} \times \texttt{gamma0_to_sigma0_ratio}$
+
+Or
+
+`sigma_0_terrain = gamma0 * gamma0_to_sigma0`  
+
+</dd></dl>
+
+Where `gamma0` and `gamma0_to_sigma0_ratio` are layers in the product.
+
+Sigma-nought (`sigma0`, $\sigma^{0}$) and can also be calculated with reference to the ellipsoid. This normalises the backscatter signal by modelling the earth's surface as an ellipsoid, rather than a terrain model. **This minimises artifacts introduced by an outdated DEM and is recommended for Antarctic applications.** This is calculated as follows: 
+
+<dl><dd>
+
+$\sigma^{0}_{E} = \gamma^{0} \times \texttt{gamma0_to_beta0_ratio} \times \sin(\texttt{incidence_angle})$
+
+Or
+
+`sigma0_E = gamma0 * gamma0_to_beta0_ratio * sin(incidence_angle)`
+
+</dd></dl>
+
+Where Where `gamma0`, `gamma0_to_beta0_ratio` and `incidence_angle` are layers in the product.
+
+Note that the use of static layers gives an approximation and can yield slightly different values of beta-nought ($\beta^{0}$, `beta0`) and sigma-nought ($\sigma^{0}$, `sigma0`) compared to when calculated directly. These differences are very small but may become larger over dramatic terrain.  
+
 
 ### Layover and shadow masking 
 
-Three key terrain distortions can occur in SAR beta_0 backscatter imagery; foreshortening, layover and shadow. Foreshortening is the brightening of the sensor-facing terrain slope (foreslope) and can be corrected easily when converted to gamma0 with an accurate DEM. Shadow is the area behind a mountain which is unobserved by the sensor and will appear as no data (nan) within the NRB product. Layover occurs when different parts of the mountain (part of the ground, foreslope and backslope) are equal distances from the sensor. This layover causes the signals to merge together to yield very bright areas in beta_0, which are impossible to fully correct for in the NRB product. The NRB product includes a mask layer which users can use to remove layover and shadow affected pixels (1 = *shadow*, 2 = *layover*, 3 = *shadow and layover*). 
+Three key terrain distortions can occur in SAR beta-nought ($\beta^{0}$, `beta0`) backscatter imagery:; foreshortening, layover and shadow. Foreshortening is the brightening of the sensor-facing terrain slope (foreslope) and can be corrected easily when converted to gamma-nought($\gamma^{0}$, `gamma0`) with an accurate DEM. Shadow is the area behind a mountain which is unobserved by the sensor and will appear as ‘no data’ (`nan`) within the NRB product. Layover occurs when different parts of the mountain (ground, foreslope and backslope) are equal distances from the sensor. This layover causes the signals to merge together to yield very bright areas in beta-nought ($\beta^{0}$, `beta0`), which are impossible to fully correct in the NRB product. The NRB product includes a mask layer which can be used to remove layover and shadow- affected pixels (where `1` = shadow, `2` = layover, and `3` = shadow and layover). 
 
 ### Speckle Filtering 
 
-Speckle is inherent to SAR imagery, caused by the interference of different microwaves as they bounce off surfaces within a resolution cell. This speckle is not random noise and is related to the amplitude of the backscatter returns and the number of looks. The number of looks is the number of radar grids that have been averaged into a geocoded resolution grid, and is available in the NRB product in a `number_of_looks` layer.  
+Speckle is inherent to SAR imagery; it is caused by the interference of different microwaves as they bounce off surfaces within a resolution cell. Speckle is not random noise and is instead related to the amplitude of the backscatter returns and the number of looks. The number of looks is the number of radar grids that have been averaged into a geocoded resolution grid and is available in the NRB product as the `number_of_looks` layer.  
 
-There are many speckle filtering methods which can be applied to the NRB product to reduce the speckle noise, and some of them make use of the number of looks to statistically model speckle noise to aid in its correction. Below is a list of widely used speckle filters: 
-* (Recommended) Lee-enhanced (adaptive number of looks) 
+There are many speckle filtering methods which can be applied to the NRB product to reduce the speckle noise, and some of them make use of the number of looks to statistically model speckle noise. Some widely used speckle filters are: 
+* Lee-enhanced (adaptive number of looks) (Recommended)
 * Simple Lee filter 
 * Lee-enhanced (fixed number of looks) 
 * Frost 
@@ -85,11 +133,11 @@ There are many speckle filtering methods which can be applied to the NRB product
 
 ### Artifacts introduced by DEMs 
 
-Digital Elevation Models approximate the terrain and may not reflect the exact conditions that the SAR sensor is responding to. This can lead to some artifacts in the imagery which end-users should be aware of, fortunately these artifacts remain consistent through time. 
+Digital Elevation Models approximate the terrain and this can lead to some artifacts in the imagery. But fortunately, these artifacts remain consistent across time. 
 
-There can be bright artifacts in NRB along ridgelines in Australia and Antarctica which are likely attributed to remnant, uncorrected layover effects. Over Australia, these artifacts appear to be about 3-5 pixels in width. Over Antarctica they can be larger. 
+There can be bright artifacts in NRB along ridgelines in Australia and Antarctica which are likely due to remnant, uncorrected layover effects. Over Australia, these artifacts appear to be around 3–5 pixels in width and over Antarctica they can be larger. 
 
-Over Antarctica, the terrain is dynamic and the DEM can quickly become out of date. This means that artifacts or inconsistencies can be introduced into the NRB product when the terrain does not match observation conditions. This is particularly true with large elevations changes over small horizontal distances, like crevasses. Users should consult the beta_0 backscatter convention to discern the origin of bright returns. 
+Over Antarctica, the terrain is dynamic and hence the DEM can quickly become out of date. This means that artifacts or inconsistencies can be introduced into the NRB product when the terrain does not match observation conditions. This is particularly true where there are large elevation changes over small horizontal distances, such as crevasses or at the ice shelf front. Users in this area should utilise the sigma-naught ellipsoidal ($\sigma_{0}^{E}) backscatter convention to minimise terrain effects. 
 
 
 ## Lineage
