@@ -48,7 +48,7 @@ Table 1: Product Variants
 |`ga_s1_nrb_iw_hh_1` |HH |Gamma-nought ($\gamma^{0}$, `gamma0`) HH backscatter and mask|
 |`ga_s1_nrb_iw_hh_hv_1` |HH, HV |Gamma-nought ($\gamma^{0}$, `gamma0`) HH and HV backscatter and mask|
 
-The trailing number in each product name is the collection number
+The trailing number in each product name is the collection number.
 
 ### Synthetic Aperture Radar 
 
@@ -71,7 +71,7 @@ The follwoing convention is what is directly observed by the radar sensor and us
 
 <dl><dd>
 
-$\beta^{0} = \gamma^{0} \times \texttt{gamma0_to_beta0_ratio}$
+$\beta^{0} = \gamma^{0} \times$ `gamma0_to_beta0_ratio`
 
 Or
 
