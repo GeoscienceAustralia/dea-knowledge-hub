@@ -85,7 +85,7 @@ The following convention removes some terrain effects and is commonly used for c
 
 <dl><dd>
 
-$\sigma^{0}_{T} = \gamma^{0} \times \texttt{gamma0_to_sigma0_ratio}$
+$\sigma^{0}_{T} = \gamma^{0} \times$ `gamma0_to_sigma0_ratio`
 
 Or
 
@@ -95,11 +95,11 @@ Or
 
 Where `gamma0` and `gamma0_to_sigma0_ratio` are layers in the product.
 
-Sigma-nought (`sigma0`, $\sigma^{0}$) and can also be calculated with reference to the ellipsoid. This normalises the backscatter signal by modelling the earth's surface as an ellipsoid, rather than a terrain model. **This minimises artifacts introduced by an outdated DEM and is recommended for Antarctic applications.** This is calculated as follows: 
+Sigma-nought ($\sigma^{0}$, `sigma0`) and can also be calculated with reference to the ellipsoid. This normalises the backscatter signal by modelling the earth's surface as an ellipsoid, rather than a terrain model. **This minimises artifacts introduced by an outdated DEM and is recommended for Antarctic applications.** This is calculated as follows: 
 
 <dl><dd>
 
-$\sigma^{0}_{E} = \gamma^{0} \times \texttt{gamma0_to_beta0_ratio} \times \sin(\texttt{incidence_angle})$
+$\sigma^{0}_{E} = \gamma^{0} \times$ `gamma0_to_beta0_ratio` $\times \sin($`incidence_angle`$)$
 
 Or
 
@@ -137,7 +137,7 @@ Digital Elevation Models approximate the terrain and this can lead to some artif
 
 There can be bright artifacts in NRB along ridgelines in Australia and Antarctica which are likely due to remnant, uncorrected layover effects. Over Australia, these artifacts appear to be around 3–5 pixels in width and over Antarctica they can be larger. 
 
-Over Antarctica, the terrain is dynamic and hence the DEM can quickly become out of date. This means that artifacts or inconsistencies can be introduced into the NRB product when the terrain does not match observation conditions. This is particularly true where there are large elevation changes over small horizontal distances, such as crevasses or at the ice shelf front. Users in this area should utilise the sigma-naught ellipsoidal ($\sigma_{0}^{E}) backscatter convention to minimise terrain effects. 
+Over Antarctica, the terrain is dynamic and hence the DEM can quickly become out of date. This means that artifacts or inconsistencies can be introduced into the NRB product when the terrain does not match observation conditions. This is particularly true where there are large elevation changes over small horizontal distances, such as crevasses or at the ice shelf front. Users in this area should utilise the sigma-naught ellipsoidal ($\sigma^{0}_{E}$) backscatter convention to minimise terrain effects. 
 
 
 ## Lineage
@@ -147,50 +147,46 @@ This product is derived from the ESA Sentinel-1 Interferometric Wide Level-1 Sin
 ### Source data 
 
 * Sentinel-1 IW Single Look Complex scenes from the Copernicus Australasia Regional Data Hub, Alaska Satellite Facility or Copernicus Data Space Ecosystem. 
-* Precise Orbit Ephemerides for back processing, or Restituted Orbit files for ongoing processing. 
-* Reference Elevation Model of Antarctica (REMA) v2 at 32 m mosaics over Antarctica and any covered sub-Antarctic islands 
+* Precise Orbit Ephemerides for backprocessing, or Restituted Orbit files for ongoing processing. 
+* Reference Elevation Model of Antarctica (REMA) version 2 at 32 m mosaics over Antarctica and any covered sub-Antarctic islands 
 * Copernicus GLO 30 DEM (Copernicus DEM 2021 release) at 30 m over Australian continent and sub-Antarctic islands outside REMA coverage. 
-* Sentinel-1 burst database derived from the ESA burst ID map, which fixes the coordinate reference system, extent and pixel alignment for each burst. 
+* Sentinel-1 burst database derived from the ESA burst ID map, which sets the coordinate reference system, extent and pixel alignment for each burst. 
 
 ### Processing steps (SEE Appendix to be linked as separate page) 
 
 Processing is run per Sentinel-1 scene by the workflow script `run_isce3_rtc_pipeline.sh` in the `sar-pipeline` Docker image. The radar processing follows the NASA JPL OPERA RTC-S1 workflow (blocks B1–B6 in the [OPERA RTC-S1 Product Specification](https://d2pn8kiwq2w21t.cloudfront.net/documents/ProductSpec_RTC-S1.pdf), JPL D-108758 Rev B, Section 2.1), with GA-specific steps for data access, DEM preparation, metadata and publishing. 
 
-The following processing steps are applied to convert the Level-1 source data into the DE Sentinel-1 IW Normalised Radar Backscatter product: 
-1. Scene and burst identification 
-2. Existing product check 
-3. Input download 
-4. Run configuration 
-5. Radiometric terrain correction and geocoding 
-6. Metadata and publishing (`sar-pipeline`) 
+The following processing steps are applied to convert the Level-1 source data into the final product: 
+1. scene and burst identification 
+2. existing product check 
+3. input download 
+4. run configuration 
+5. radiometric terrain correction and geocoding 
+6. metadata and publishing 
 
 ### Methods and Software 
 
-* **Area-projection RTC and geocoding**. Radiometric terrain correction and geocoding use the area-based projection algorithm of Shiroma, G. H. X., Lavalle, M. and Buckley, S. M. (2022), ‘An Area-Based Projection Algorithm for SAR Radiometric Terrain Correction and Geocoding’, IEEE Transactions on Geoscience and Remote Sensing, 60, 1–23. The algorithm is implemented in ISCE3 and described in the OPERA RTC-S1 ATBD (JPL D-107393). 
+* **Area-projection RTC and geocoding**. Radiometric terrain correction and geocoding use the area-based projection algorithm of Shiroma, Lavalle and Buckley (2022). The algorithm is implemented in ISCE3 and described in the OPERA RTC-S1 ATBD (JPL D-107393). 
 
-* **ISCE3 v0.24.4** (InSAR Scientific Computing Environment, 3rd generation) is the radar processing back end. GA uses v0.24.4 instead of the v0.15.0 pinned by upstream OPERA, to include fixes for the atmospheric (geolocation) corrections identified by GA. 
+* **ISCE3 v0.24.4** (InSAR Scientific Computing Environment, 3rd generation) is the radar processing back end. This product uses version 0.24.4 to include fixes for the atmospheric (geolocation) corrections identified by GA, instead of version 0.15.0 pinned by upstream OPERA. 
 
 * **OPERA RTC Science Application Software**: the GA fork [`GeoscienceAustralia/RTC`](https://github.com/GeoscienceAustralia/RTC), release v1.0.7-GA-prod, of NASA JPL [`opera-adt/RTC`](https://github.com/opera-adt/RTC). The fork updates ISCE3 and sets GA processing settings and contact metadata. 
 
-* **s1-reader v0.2.6** (OPERA) reads the SAFE files, burst metadata, burst IDs, and the calibration and noise look-up tables. - [https://github.com/isce-framework/s1-reader](https://github.com/isce-framework/s1-reader)  
+* **s1-reader v0.2.6** (OPERA) reads the SAFE files, burst metadata, burst IDs, and the calibration and noise look-up tables, see [isce-framework/s1-reader](https://github.com/isce-framework/s1-reader)  
 
-* **dem-handler v0.2.6** (GA) mosaics the DEM tiles, handles the antimeridian, and converts the DEM to ellipsoidal heights. - [https://github.com/GeoscienceAustralia/dem-handler](https://github.com/GeoscienceAustralia/dem-handler)  
+* **dem-handler v0.2.6** (GA) mosaics the DEM tiles, handles the antimeridian, and converts the DEM to ellipsoidal heights, see [GeoscienceAustralia/dem-handler](https://github.com/GeoscienceAustralia/dem-handler)  
 
-* **sar-pipeline** (GA) handles orchestration, data search and download, run-configuration generation, STAC metadata, and upload to S3. - [https://github.com/GeoscienceAustralia/sar-pipeline](https://github.com/GeoscienceAustralia/sar-pipeline) 
+* **sar-pipeline** (GA) handles orchestration, data search and download, run configuration generation, STAC metadata, and upload to S3, see [GeoscienceAustralia/sar-pipeline](https://github.com/GeoscienceAustralia/sar-pipeline) 
 
-* **Burst database v0.18.0** is derived from ESA’s Sentinel-1 burst ID map using the OPERA burst database tools. It fixes the CRS and the 20 m grid for each burst. 
+* **Burst database v0.18.0** is derived from ESA’s Sentinel-1 burst ID map using the OPERA burst database tools. It sets the CRS and the 20 m grid for each burst. 
 
-* **Workflow selection**. OPERA-ISCE3 was selected after an evaluation of five open workflows (OPERA-ISCE3, pyroSAR-SNAP, pyroSAR-GAMMA, HyP3-GAMMA and s1ard-SNAP) over Australia and Antarctica. It gave the best geolocation and image quality, it supports reusable static layers, and it can support InSAR in future. 
+* **Workflow selection**. OPERA-ISCE3 was selected after an evaluation of five open workflows over Australia and Antarctica (OPERA-ISCE3, pyroSAR-SNAP, pyroSAR-GAMMA, HyP3-GAMMA and s1ard-SNAP). Of these workflows, it was selected because it gave the best geolocation and image quality, it supports reusable static layers and it can support InSAR in the future.
 
-* **Production at scale**. Production runs on AWS: CDSE push subscriptions and an API Gateway feed SQS, then Step Functions, then AWS Batch on EC2. Daily completeness reports compare processed products with the CDSE catalogue. 
+* **Production at scale**. Production runs on AWS, involving a subscription to the Copernicus Data Space Ecosystem (CDSE) and an API gateway feeding into Amazon SQS. Step functions and AWS Batch process the data on Amazon EC2. Daily completeness reports compare the processed product with the CDSE catalogue. 
 
 ## References 
 
 Shiroma, G. H., Lavalle, M., & Buckley, S. M. (2022). An area-based projection algorithm for SAR radiometric terrain correction and geocoding. *IEEE Transactions on Geoscience and Remote Sensing*, 60, 1-23. 
 
-### Processing steps
 
-### Software
-
-% ## References
 
